@@ -1,0 +1,19 @@
+<hr />
+<div class="videojuegos">
+    <h2>listado de videojuegos</h2>
+    <ul>
+        @for (juego of videojuegos; track juego)
+        {
+        <li>{{juego}}</li>
+        }
+        @empty
+        {
+        <li>no hay videojuegos</li>
+        }
+
+
+    </ul>
+    <h4>{{nuevoVideojuego}}</h4>
+    <input [(ngModel)]="nuevoVideojuego" type="text" placeholder="nuevo videojuego">
+    <button (click)="addjuego()">agregar</button>
+</div>

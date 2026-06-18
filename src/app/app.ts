@@ -1,12 +1,17 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Videojuegos } from "./components/videojuegos/videojuegos";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet, Videojuegos],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
-export class App {
-  protected readonly title = signal('angular-15-minutos');
+export class AppComponent {
+  meuproyecto = 'angular-15-minutos';
+  descripcion = 'angular moderno';
+  profesor ='Pichau';
 }
+
